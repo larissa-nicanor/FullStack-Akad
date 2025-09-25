@@ -1,3 +1,4 @@
+import React from "react"; // Importa o React
 
 const App = () => { // Componente funcional
     return (

@@ -1,3 +1,4 @@
+import React from "react"; // Importa o React
 import { createRoot } from "react-dom"; 
 import App from "./app"; // Importa o componente App
 

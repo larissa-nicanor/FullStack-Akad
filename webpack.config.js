@@ -5,7 +5,7 @@ const HtmlWebpackPlugin = require('html-webpack-plugin');
 module.exports = {
     entry: './src/index.js', // ponto de entrada para o aplicativo
     output: {//propriedade de saída, qual arquivo será gerado
-        path: path.resolve(__dirname + "dist"), //caminho absoluto do diretório
+        path: path.resolve(__dirname, "dist"), //caminho absoluto do diretório
         filename: 'bundle.js' //nome do arquivo gerado
     },
     module: {
